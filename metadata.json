@@ -1,0 +1,6 @@
+{
+  "name": "Kinetix Cut",
+  "description": "Browser-based non-linear video editor with WebGL compositing, multi-track timeline, keyframe animation, Web Audio mixing, and WebCodecs export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
